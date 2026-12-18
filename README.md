@@ -2,7 +2,27 @@
 
 ![Alexa Devices in the eisy-ui](alexa-screen.jpg)
 
-Controls the Echo devices on your Amazon account through Amazon's cloud (unofficial, the same method Home Assistant's Alexa Devices integration uses).
+**Do you want full control of your Alexas from your EISY?**
+
+Alexa Devices connects every Echo on your Amazon account to your eisy programs, scenes and buttons. Anything you can ask Alexa to do, your house can now ask for you.
+
+**Play music from a program.** Save a command like "play jazz", "play the news" or "play my morning playlist", and a program sends it to the Echo you choose, to a speaker group, or to every Echo. Start the music when you wake, stop it when you leave, play something when guests arrive. It plays whatever Alexa would play for that sentence, so link your music service in the Alexa app first.
+
+**Run your Alexa routines.** Start any routine you already made in the Alexa app from an eisy program, scene or button. One press can run your whole Alexa setup.
+
+**Are your Alexas online?** Each Echo has its own node showing Online or Offline. Write a program that tells you the moment one drops off.
+
+**Watch alarms, timers and reminders.** Each Echo shows its next alarm, next timer and next reminder in minutes. Dim the lights when the bedtime alarm is near, or flash a light when the oven timer is almost done.
+
+**Send any command you would say to Alexa.** Save up to 20 typed voice commands, such as "what time is it", and send them from your programs.
+
+**And make your Alexas talk.** Save up to 20 of your own messages ("the garage door is open", "the washer is done") and have an Echo say or announce them. Play 41 built-in Alexa sounds by name for chimes and alerts.
+
+**Ideas:** morning music when the bedroom motion sensor trips after 6 AM. Stop the music when the last light goes off. Run your "movie night" routine from a button. Get a push message when an Echo goes offline.
+
+**Please note:** this uses Amazon's unofficial connection, the same method Home Assistant's Alexa Devices integration uses. If Amazon changes things, it can disconnect or stop working until the plugin is updated, and Amazon can limit or block it at any time. Announcing to all devices can be slow because Amazon limits requests. Not made or approved by Amazon.
+
+7-day free trial in the eisy plugin store, then $20. FULLY COMPATIBLE WITH NEW EISY PLUGINS.
 
 **Nodes:** Announcements (speak or announce a saved message), Sounds (41 built-in Alexa sounds by name), Voice Commands (send a saved typed command), Routines (run an Alexa routine), and one node per Echo showing its next alarm, next timer and next reminder in minutes (the text label shows the time, or minutes left for a timer; None when nothing is set).
 
