@@ -6,7 +6,7 @@
 
 Alexa Devices connects every Echo on your Amazon account to your eisy programs, scenes and buttons. Anything you can ask Alexa to do, your house can now ask for you.
 
-**Play music from a program.** Save a command like "play jazz", "play the news" or "play my morning playlist", and a program sends it to the Echo you choose, to a speaker group, or to every Echo. Start the music when you wake, stop it when you leave, play something when guests arrive. It plays whatever Alexa would play for that sentence, so link your music service in the Alexa app first.
+**New in 2.0: music nodes for Pandora, Apple Music and Amazon Music.** Save your favorite stations, playlists, artists or albums, pick an Echo or speaker group, then play, pause, resume, stop and skip from a program, scene or button. Pandora also has thumbs up and thumbs down. Start the music when you wake, stop it when you leave. Link each service in the Alexa app first.
 
 **Run your Alexa routines.** Start any routine you already made in the Alexa app from an eisy program, scene or button. One press can run your whole Alexa setup.
 
@@ -20,7 +20,7 @@ Alexa Devices connects every Echo on your Amazon account to your eisy programs, 
 
 **Ideas:** morning music when the bedroom motion sensor trips after 6 AM. Stop the music when the last light goes off. Run your "movie night" routine from a button. Get a push message when an Echo goes offline.
 
-**Please note:** this uses Amazon's unofficial connection, the same method Home Assistant's Alexa Devices integration uses. If Amazon changes things, it can disconnect or stop working until the plugin is updated, and Amazon can limit or block it at any time. Announcing to all devices can be slow because Amazon limits requests. Not made or approved by Amazon.
+**Please note:** this uses Amazon's unofficial connection, the same method Home Assistant's Alexa Devices integration uses. If Amazon changes things, it can disconnect or stop working until the plugin is updated, and Amazon can limit or block it at any time. Announcing to all devices can be slow because Amazon limits requests. Not made or approved by Amazon, Pandora or Apple.
 
 7-day free trial in the eisy plugin store, then $20. FULLY COMPATIBLE WITH NEW EISY PLUGINS.
 
@@ -33,6 +33,17 @@ Alexa Devices connects every Echo on your Amazon account to your eisy programs, 
 **Target:** each of those nodes has a Target (All Devices or one Echo or speaker group). Use Set Target, then the action command. Announcing to All Devices can be slow because Amazon limits requests; use a speaker group when you can.
 
 Amazon can change or block this unofficial connection, and it limits how often it can be used.
+
+### Music: Pandora, Apple Music, Amazon Music
+Link each service you use in the **Alexa app** first (More, Settings, Music & Podcasts). The Echo plays it with your own account there; this plugin never needs those passwords. Some services need their own subscription to pick songs and playlists.
+
+Add a setting for each thing you want to pick from. The name starts with `pandora`, `apple` or `amazon`, and the value is what you would say after "play":
+
+- `pandora Todays Hits` with value `Today's Hits station`
+- `apple Workout` with value `my playlist Workout`
+- `amazon Adele` with value `songs by Adele`
+
+If the value is empty, the name is played. Up to 20 for each service. On the node, use **Set Echo** once, then **Play**.
 
 ## Before you start
 
@@ -52,6 +63,11 @@ Up to 20 messages and 20 commands.
 **Note:** this uses Amazon's unofficial app connection. Amazon can change or block it at any time.
 
 ## Changelog
+
+### 2.0.0
+- New Pandora, Apple Music and Amazon Music nodes: play your own saved stations, playlists, artists or albums on an Echo or speaker group.
+- Pause, resume, stop, next and previous; Pandora also has thumbs up and thumbs down.
+- Your existing nodes and programs are unchanged.
 
 ### 0.2.1
 - The sign-in message now says to wait up to 2 minutes and not to restart, instead of showing an old email and password message.
