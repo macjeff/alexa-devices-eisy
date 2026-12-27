@@ -6,7 +6,9 @@
 
 Alexa Devices connects every Echo on your Amazon account to your eisy programs, scenes and buttons. Anything you can ask Alexa to do, your house can now ask for you.
 
-**New in 2.0: music nodes for Pandora, Apple Music and Amazon Music.** Save your favorite stations, playlists, artists or albums, pick an Echo or speaker group, then play, pause, resume, stop and skip from a program, scene or button. Pandora also has thumbs up and thumbs down. Start the music when you wake, stop it when you leave. Link each service in the Alexa app first.
+**New in 2.1: other plugins can have your Echo speak.** Alexa Devices now works directly with [Weather Warnings](https://github.com/macjeff/weather-warnings-eisy): your Echo says a sentence you type for each weather alert, in the room you choose. Nothing to set up in Alexa Devices; it works while the plugin is signed in. Requests older than two minutes are dropped so nothing is said late.
+
+**Also: music nodes for Pandora, Apple Music and Amazon Music.** Save your favorite stations, playlists, artists or albums, pick an Echo or speaker group, then play, pause, resume, stop and skip from a program, scene or button. Pandora also has thumbs up and thumbs down. Start the music when you wake, stop it when you leave. Link each service in the Alexa app first.
 
 **Run your Alexa routines.** Start any routine you already made in the Alexa app from an eisy program, scene or button. One press can run your whole Alexa setup.
 
@@ -63,6 +65,10 @@ Up to 20 messages and 20 commands.
 **Note:** this uses Amazon's unofficial app connection. Amazon can change or block it at any time.
 
 ## Changelog
+
+### 2.1.0
+- Other plugins on your eisy can now ask Alexa Devices to speak a sentence on an Echo you choose. Weather Warnings 1.1 uses it to say your own sentence for each weather alert.
+- Your existing nodes and programs are unchanged.
 
 ### 2.0.0
 - New Pandora, Apple Music and Amazon Music nodes: play your own saved stations, playlists, artists or albums on an Echo or speaker group.
