@@ -66,6 +66,9 @@ Up to 20 messages and 20 commands.
 
 ## Changelog
 
+### 2.1.1
+- Maintenance update. Your existing nodes and programs are unchanged.
+
 ### 2.1.0
 - Other plugins on your eisy can now ask Alexa Devices to speak a sentence on an Echo you choose. Weather Warnings 1.1 uses it to say your own sentence for each weather alert.
 - Your existing nodes and programs are unchanged.
