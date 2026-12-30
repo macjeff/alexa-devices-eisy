@@ -8,6 +8,8 @@ Alexa Devices connects every Echo on your Amazon account to your eisy programs, 
 
 **New in 2.1: other plugins can have your Echo speak.** Alexa Devices now works directly with [Weather Warnings](https://github.com/macjeff/weather-warnings-eisy): your Echo says a sentence you type for each weather alert, in the room you choose. Nothing to set up in Alexa Devices; it works while the plugin is signed in. Requests older than two minutes are dropped so nothing is said late.
 
+**New in 2.2: other plugins can choose which Echo speaks, by its name (for example Jeffs office) or by its number.** The Target list now shows every Echo with its number, like Jeffs office (11).
+
 **Also: music nodes for Pandora, Apple Music and Amazon Music.** Save your favorite stations, playlists, artists or albums, pick an Echo or speaker group, then play, pause, resume, stop and skip from a program, scene or button. Pandora also has thumbs up and thumbs down. Start the music when you wake, stop it when you leave. Link each service in the Alexa app first.
 
 **Run your Alexa routines.** Start any routine you already made in the Alexa app from an eisy program, scene or button. One press can run your whole Alexa setup.
