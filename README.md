@@ -68,6 +68,9 @@ Up to 20 messages and 20 commands.
 
 ## Changelog
 
+### 2.2.1
+- A repeating Amazon "Service Unavailable" warning in the log is now written once and retried hourly instead of every 5 minutes. Nothing else changes.
+
 ### 2.2.0
 - Other plugins on your eisy can now choose which Echo speaks, by its name (for example Jeffs office) or by its number. The Target list now shows every Echo with its number.
 - Your existing nodes and programs are unchanged.
